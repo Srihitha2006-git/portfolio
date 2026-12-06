@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srihitha — Full Stack Developer & UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Lohitha: Full Stack Developer, UI/UX Designer & Data Science Specialist crafting high-impact digital experiences.">
+
+  <!-- Google Fonts: Oswald & Syne for bold headline, Outfit for clean body, Great Vibes for elegant signature, JetBrains Mono for code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=JetBrains+Mono:wght@400;500;700&family=Oswald:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Progress Bar during initial frame preloading -->
+  <div id="loader" class="loader">
+    <div class="loader-bar" id="loaderBar"></div>
+  </div>
+
+  <!-- Fixed 3D Walking Canvas Scroll Animation -->
+  <canvas id="animationCanvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        SRIHITHA<span class="brand-dot">.</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">ABOUT</a>
+        <a href="#projects" class="nav-link">PROJECTS</a>
+        <a href="#skills" class="nav-link">SKILLS</a>
+        <a href="#experience" class="nav-link">EXPERIENCE</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-talk">
+          LET'S TALK <span class="arrow">↗</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Scrollable Content Overlay -->
+  <main class="page-content" id="pageContent">
+
+    <!-- HERO SECTION (Matches reference image directly) -->
+    <section class="section hero-section" id="hero">
+      <div class="hero-container">
+        <!-- Left Hero Content -->
+        <div class="hero-left">
+          <h1 class="hero-title">
+            <span class="hero-line line-1">I BUILD</span>
+            <span class="hero-line line-2">DIGITAL</span>
+            <span class="hero-line line-3">EXPERIENCES</span>
+          </h1>
+
+          <div class="hero-roles">
+            <span>FULL STACK DEVELOPER</span>
+            <span class="bullet">•</span>
+            <span>UI/UX DESIGNER</span>
+            <span class="bullet">•</span>
+            <span>DATA SCIENCE</span>
+          </div>
+
+          <p class="hero-desc">
+            I turn bold ideas into seamless digital experiences.<br>
+            Where frontend meets powerful backend, and code transforms vision into impact.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://github.com/Srihitha2006-git" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              EXPLORE MY WORK <span class="arrow">↗</span>
+            </a>
+            <a href="https://drive.google.com/file/d/1rQym77Dw_fDF7AFtsE0zUwk-gZ6CxbUb/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="btnResume">
+              DOWNLOAD RESUME <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Hero Elements: Quote, Signature & 3D Medallion -->
+        <div class="hero-right">
+          <div class="hero-quote-box">
+            <p class="hero-quote">
+              <span class="quote-mark">“</span> CODE IS MY CRAFT,<br>
+              IMPACT IS MY GOAL. <span class="quote-mark">”</span>
+            </p>
+            <div class="hero-signature">Srihitha</div>
+          </div>
+
+          <div class="medallion-wrapper">
+            <div class="code-medallion" title="Code Craft Emblem">
+              <div class="medallion-ring"></div>
+              <div class="medallion-inner">
+                <span class="medallion-symbol">&lt; / &gt;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <div class="scroll-hint">
+        <span class="scroll-text">SCROLL TO EXPLORE</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="section-tag">01 / DISCOVERY</div>
+          <h2 class="section-title">ABOUT ME</h2>
+          <p class="section-subtitle">Architecting high-performance digital products at the intersection of engineering and design.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Glass Card: Narrative -->
+          <div class="glass-card about-story-card">
+            <div class="card-glow"></div>
+            <h3 class="card-title">Crafting With Purpose</h3>
+            <p class="card-text">
+              I am a multidisciplinary engineer specializing in building modern web applications, scalable cloud microservices, and interactive user interfaces.
+            </p>
+            <p class="card-text">
+              With a background spanning both frontend aesthetic mastery and rigorous data-driven backend systems, I build software that feels intuitive, operates with ultra-low latency, and solves complex business challenges.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-bullet">✦</span>
+                <span>Production-grade full stack system architecture</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-bullet">✦</span>
+                <span>Modern interactive 3D, WebGL & motion design</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-bullet">✦</span>
+                <span>AI model integration & intelligent data pipelines</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Glass Card: User Portrait Photo -->
+          <div class="glass-card about-photo-card">
+            <div class="card-glow"></div>
+            <div class="photo-container">
+              <img src="profile.jpg" alt="Srihitha" class="profile-photo">
+              <div class="photo-vignette"></div>
+              
+              <div class="photo-info">
+                <div class="photo-name">SRIHITHA</div>
+                <div class="photo-role">FULL STACK DEVELOPER • UI/UX DESIGNER</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="section-tag">02 / Projects 
+          </div>
+          <h2 class="section-title">FEATURED WORK</h2>
+          <p class="section-subtitle">A curated selection of production web platforms, AI chatbots, and interactive experiences.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card">
+            <div class="project-header">
+              <div class="project-category">Leave system by mern stack</div>
+              <div class="project-year">2026</div>
+            </div>
+            <h3 class="project-title">Role-based leave management system</h3>
+            <p class="project-desc">
+              Autonomous multi-agent intelligence platform with real-time vector search, dynamic workflow orchestration, and high-speed semantic caching.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">React.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">Mongo DB</span>
+            </div>
+            <div class="project-links">
+              <a href="https://leave-project-nine.vercel.app" class="link-btn">Live Preview <span class="arrow">↗</span></a>
+              <a href="https://github.com/Srihitha2006-git/leave-project" class="link-btn secondary">Architecture <span class="arrow">↗</span></a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card">
+            <div class="project-header">
+              <div class="project-category">Java full stack</div>
+              <div class="project-year">2026</div>
+            </div>
+            <h3 class="project-title">Wellness-therapies Marketplace</h3>
+            <p class="project-desc">
+              Developed for  remote Hospital management where practitioners hold live meetings with patients and AI triage service on medicines according to the prescription given.
+            </p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">springboot</span>
+              <span class="tag">Mysql</span>
+              <span class="tag">Postman</span>
+              <span class="tag">Razorpay</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Srihitha2006-git/Wellness-Marketplace2026" class="link-btn">Live Preview <span class="arrow">↗</span></a>
+              <a href="https://github.com/Srihitha2006-git/Wellness-Marketplace2026/blob/main/Wellness%20Marketplace%20for%20Alternative%20Therapies.pdf" class="link-btn secondary">Case Study <span class="arrow">↗</span></a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card">
+            <div class="project-header">
+              <div class="project-category">Java full stack and chatbots</div>
+              <div class="project-year">2026</div>
+            </div>
+            <h3 class="project-title">ForgeAI</h3>
+            <p class="project-desc">
+              ForgeAI is a comprehensive software platform for enterprise businesses which is designed with the products contain utensils, kitchenware and furniture appliances with AI chatbot facility
+            </p>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">springboot</span>
+              <span class="tag">React</span>
+              <span class="tag">Mysql</span>
+            </div>
+            <div class="project-links">
+              <a href="#contact" class="link-btn">Live Preview <span class="arrow">↗</span></a>
+              <a href="#contact" class="link-btn secondary">Source Code <span class="arrow">↗</span></a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="glass-card project-card">
+            <div class="project-header">
+              <div class="project-category">DATA SCIENCE & TELEMETRY</div>
+              <div class="project-year">2024</div>
+            </div>
+            <h3 class="project-title">PULSE Analytics Engine</h3>
+            <p class="project-desc">
+              Cloud-native time-series anomaly detection engine analyzing 10M+ events per minute with predictive machine learning alerts.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Apache Kafka</span>
+              <span class="tag">Docker</span>
+              <span class="tag">D3.js</span>
+              <span class="tag">React</span>
+            </div>
+            <div class="project-links">
+              <a href="#contact" class="link-btn">Live Preview <span class="arrow">↗</span></a>
+              <a href="#contact" class="link-btn secondary">Whitepaper <span class="arrow">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="section-tag">03 / TECHNICAL CAPABILITY</div>
+          <h2 class="section-title">SKILLS & EXPERTISE</h2>
+          <p class="section-subtitle">A balanced fusion of cutting-edge technologies, modern frameworks, and engineering discipline.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Card 1 -->
+          <div class="glass-card skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3 class="skill-group-title">Frontend Engineering</h3>
+            <p class="skill-group-desc">Building responsive, accessible, high-framerate interfaces with pixel-perfect attention to detail.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">React</span>
+              <span class="skill-pill">Next.js</span>
+              <span class="skill-pill">TypeScript</span>
+              <span class="skill-pill">Three.js / WebGL</span>
+              <span class="skill-pill">HTML5 Canvas</span>
+              <span class="skill-pill">GSAP Motion</span>
+              <span class="skill-pill">Tailwind / CSS</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 2 -->
+          <div class="glass-card skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3 class="skill-group-title">Backend Architecture</h3>
+            <p class="skill-group-desc">Designing scalable microservices, clean REST & GraphQL APIs, and robust data storage layers.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">Node.js</span>
+              <span class="skill-pill">Express</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">FastAPI</span>
+              <span class="skill-pill">PostgreSQL</span>
+              <span class="skill-pill">MongoDB</span>
+              <span class="skill-pill">Redis</span>
+              <span class="skill-pill">Docker</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 3 -->
+          <div class="skill-card glass-card">
+            <div class="skill-icon">🎨</div>
+            <h3 class="skill-group-title">UI/UX & Product Design</h3>
+            <p class="skill-group-desc">Crafting seamless user journeys, intuitive design systems, and delightful micro-interactions.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">Figma Prototyping</span>
+              <span class="skill-pill">Design Systems</span>
+              <span class="skill-pill">User Research</span>
+              <span class="skill-pill">Wireframing</span>
+              <span class="skill-pill">Design Tokens</span>
+              <span class="skill-pill">Micro-Interactions</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 4 -->
+          <div class="glass-card skill-card">
+            <div class="skill-icon">🧠</div>
+            <h3 class="skill-group-title">Data Science & AI</h3>
+            <p class="skill-group-desc">Leveraging modern ML frameworks, LLMs, and real-time streaming data analytics.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">Machine Learning</span>
+              <span class="skill-pill">PyTorch</span>
+              <span class="skill-pill">LangChain</span>
+              <span class="skill-pill">Data Pipelines</span>
+              <span class="skill-pill">Vector DBs</span>
+              <span class="skill-pill">Predictive Modeling</span>
+              <span class="skill-pill">Data Visualization</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section class="section experience-section" id="experience">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="section-tag">04 / CAREER MILESTONES</div>
+          <h2 class="section-title">EXPERIENCE</h2>
+          <p class="section-subtitle">Delivering measurable impact across forward-thinking engineering teams and client projects.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-role">Lead Full Stack Architect</span>
+                <span class="timeline-period">2024 — PRESENT</span>
+              </div>
+              <div class="timeline-company">Apex Digital Labs</div>
+              <p class="timeline-desc">
+                Architecting next-generation SaaS enterprise applications, reducing server response times by 45%, and directing technical roadmaps across full stack and design teams.
+              </p>
+              <div class="timeline-stack">
+                <span>Next.js</span> • <span>Node.js</span> • <span>PostgreSQL</span> • <span>Docker</span> • <span>AWS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-role">Senior Frontend & Creative Developer</span>
+                <span class="timeline-period">2022 — 2024</span>
+              </div>
+              <div class="timeline-company">Vanguard Studios</div>
+              <p class="timeline-desc">
+                Developed immersive 3D web experiences, dynamic interactive landing pages, and accessible component design systems for tier-1 global brands.
+              </p>
+              <div class="timeline-stack">
+                <span>React</span> • <span>Three.js</span> • <span>TypeScript</span> • <span>GLSL</span> • <span>GSAP</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-role">UI/UX & Data Analytics Engineer</span>
+                <span class="timeline-period">2020 — 2022</span>
+              </div>
+              <div class="timeline-company">Nova Intelligence</div>
+              <p class="timeline-desc">
+                Spearheaded the unified UI design system and built customer telemetry dashboards handling over 500k monthly active users.
+              </p>
+              <div class="timeline-stack">
+                <span>Figma</span> • <span>Vue.js</span> • <span>Python</span> • <span>FastAPI</span> • <span>D3.js</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="section-tag">05 / COLLABORATION</div>
+          <h2 class="section-title">LET'S CONNECT</h2>
+          <p class="section-subtitle">Have a visionary project in mind or looking for top-tier full stack leadership? Let's talk.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Glass Card: Direct Contact & Info -->
+          <div class="glass-card contact-info-card">
+            <h3 class="contact-card-title">Initiate a Conversation</h3>
+            <p class="contact-card-text">
+              I am always open to discussing cutting-edge engineering opportunities, advisory roles, and high-impact freelance collaborations.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <div class="contact-icon">✉️</div>
+                <div class="contact-detail">
+                  <span class="detail-label">DIRECT EMAIL</span>
+                  <a href="mailto:lohitha.dev@example.com" class="detail-value">lohitha.dev@example.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div class="contact-detail">
+                  <span class="detail-label">LOCATION & AVAILABILITY</span>
+                  <span class="detail-value">San Francisco, CA • Worldwide Remote</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">⚡</div>
+                <div class="contact-detail">
+                  <span class="detail-label">RESPONSE TIME</span>
+                  <span class="detail-value">Within 24 Hours</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub <span class="arrow">↗</span></a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn <span class="arrow">↗</span></a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn">X / Twitter <span class="arrow">↗</span></a>
+              <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="social-btn">Dribbble <span class="arrow">↗</span></a>
+            </div>
+          </div>
+
+          <!-- Right Glass Card: Interactive Contact Form -->
+          <div class="glass-card contact-form-card">
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="nameInput">YOUR NAME</label>
+                <input type="text" id="nameInput" name="name" placeholder="John Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="emailInput">YOUR EMAIL</label>
+                <input type="email" id="emailInput" name="email" placeholder="john@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subjectInput">PROJECT SCOPE</label>
+                <select id="subjectInput" name="scope">
+                  <option value="Full Stack Web Development">Full Stack Web Development</option>
+                  <option value="UI/UX & Product Design">UI/UX & Product Design</option>
+                  <option value="AI Integration & Data Science">AI Integration & Data Science</option>
+                  <option value="Consulting & Architecture">Consulting & Architecture</option>
+                  <option value="Full-Time Opportunity">Full-Time Opportunity</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="messageInput">YOUR MESSAGE</label>
+                <textarea id="messageInput" name="message" rows="4" placeholder="Tell me about your project, goals, and timeline..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                SEND MESSAGE <span class="arrow">↗</span>
+              </button>
+
+              <div class="form-feedback" id="formFeedback"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bar -->
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-brand">
+            <span>© 2026 SRIHITHA.</span>
+            <span class="footer-sub">ALL RIGHTS RESERVED.</span>
+          </div>
+
+          <div class="footer-tagline">
+            DESIGNED & ENGINEERED WITH PASSION
+          </div>
+
+          <a href="#hero" class="btn-back-top" id="btnBackTop">
+            BACK TO TOP <span class="arrow">↑</span>
+          </a>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
